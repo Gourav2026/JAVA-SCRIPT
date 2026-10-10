@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 8px;
+  width: 320px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+}
+
+/* State when input fails */
+input.invalid-input {
+  border-color: #e74c3c;
+}
+
+/* State when input passes */
+input.valid-input {
+  border-color: #2ecc71;
+}
+
+/* Email error message - hidden by default */
+.error {
+  color: #e74c3c;
+  font-size: 12px;
+  margin-top: 4px;
+  display: none; 
+}
+
+.error.show {
+  display: block;
+}
+
+/* Password rules checklist */
+.rules {
+  list-style: none;
+  margin-top: 8px;
+}
+
+.rules li {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 4px;
+}
+
+/* Use JS to toggle these classes on the <li> elements */
+.rules li.valid {
+  color: #2ecc71;
+}
+
+.rules li.valid::before {
+  content: "✓ ";
+}
+
+.rules li.invalid {
+  color: #e74c3c;
+}
+
+.rules li.invalid::before {
+  content: "✕ ";
+}
+
+/* Submit button */
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+}
+
+#results{
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  color: #09883e;
+}

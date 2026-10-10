@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Validator</title>
+  <link rel="stylesheet" href="01email.css">
+</head>
+<body>
+
+  <div  class="card">
+    <h2>Login Validator</h2>
+
+    <form id="authForm">
+      <!-- Email Section -->
+      <div class="field">
+        <label for="email">Email</label>
+        <input autocomplete="off" type="email" id="email" placeholder="example@mail.com">
+        <p class="error" id="emailError"></p>
+      </div>
+
+      <!-- Password Section -->
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter password">
+        <p class="error" id="passwordError"></p>
+        <!-- Checklist for Password -->
+        <ul class="rules">
+          <li id="ruleLength">At least 8 characters</li>
+          <li id="ruleNumber">At least 1 number</li>
+          <li id="ruleSpecial">At least 1 special character</li>
+        </ul>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" id="submitBtn">Submit</button>
+    </form>
+    <div id="results"></div>
+  </div>
+
+  <script src="01email.js"></script>
+</body>
+</html>
